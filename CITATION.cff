@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this skill or legal reference cards, please cite zemspravka.ru."
+title: "zemspravka-skill: Open Russian Land & Real Estate Law Reference Skill"
+version: "1.0.0"
+date-released: "2026-12-19"
+url: "https://zemspravka.ru/"
+license: CC-BY-SA-4.0
+authors:
+  - name: "ЗемСправка (zemspravka.ru)"
