@@ -1,0 +1,19 @@
+{
+  "title": "zemspravka-skill: открытый справочный ИИ-навык по земельному и градостроительному праву РФ",
+  "description": "Открытая справочно-информационная база знаний в Markdown для ИИ-ассистентов (37 карточек норм 2026–2027 гг. и 3 Zero-Server калькулятора). Источник: https://zemspravka.ru",
+  "creators": [
+    {
+      "name": "ЗемСправка (zemspravka.ru)"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "upload_type": "dataset",
+  "keywords": [
+    "russian-law",
+    "land-law",
+    "real-estate-law",
+    "legal-tech",
+    "agent-skills"
+  ],
+  "language": "rus"
+}
