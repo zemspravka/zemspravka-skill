@@ -11,7 +11,9 @@
   - **Калькулятор штрафа по ст. 8.8 КоАП РФ (нецелевое использование и неосвоение)** — [https://zemspravka.ru/kalkulyatory/shtraf-8-8-koap/](https://zemspravka.ru/kalkulyatory/shtraf-8-8-koap/) (минимальный и максимальный штраф для граждан, ИП/должностных лиц и ООО)
   - **Чек-лист проверки земельного участка перед покупкой (2026–2027)** — [https://zemspravka.ru/kalkulyatory/proverka-uchastka/](https://zemspravka.ru/kalkulyatory/proverka-uchastka/) (проверка ВРИ, ЗОУИТ, границ в ЕГРН, обременений и рисков сделки перед покупкой).
   - **Калькулятор освоения участка по 307-ФЗ (2025–2028)** — [https://zemspravka.ru/kalkulyatory/osvoenie-307-fz/](https://zemspravka.ru/kalkulyatory/osvoenie-307-fz/) (срок освоения 3 года, переходный срок до 2028 года для прав до 01.03.2025, риск штрафа и изъятия).
-- **Лицензия:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+- **Лицензии:**
+  - код, инструкции и `SKILL.md` — [Apache License 2.0](LICENSE);
+  - открытый стартовый пакет карточек в `references/` — [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE-CARDS).
 
 ## Быстрая установка
 
@@ -25,7 +27,15 @@ npx skills add zemspravka/zemspravka-skill
 - `CHANGELOG.md` — история обновлений и еженедельных сверок законодательства
 - `CITATION.cff` и `.zenodo.json` — метаданные для цитирования и DOI
 - `.sourcecraft/skills/zemspravka/SKILL.md` — манифест витрины ИИ-навыков SourceCraft
-- `LICENSE` — CC BY-SA 4.0
+- `.agents/skills/zemspravka/SKILL.md` — тот же навык для GitVerse и GigaAgent
+- `LICENSE` — Apache-2.0 (код, инструкции и `SKILL.md`)
+- `LICENSE-CARDS` — CC BY 4.0 (открытый стартовый пакет карточек)
+
+## Зеркала
+- GitHub: https://github.com/zemspravka/zemspravka-skill
+- GitVerse: https://gitverse.ru/zemspravka/zemspravka-skill
+
+Для агентов GitVerse и GigaAgent навык также лежит в `.agents/skills/zemspravka/SKILL.md`. Карточки по-прежнему в корневом каталоге `references/`.
 
 ## Сайт проекта
 - Главная и живой поиск: https://zemspravka.ru/

@@ -1,5 +1,13 @@
 # История изменений
 
+## 25.12.2026 — лицензии Apache-2.0 + CC BY 4.0 и формат GitVerse / GigaAgent
+
+- Лицензии приведены к утверждённой схеме: `LICENSE` — Apache License 2.0 для кода, инструкций и `SKILL.md`; добавлен `LICENSE-CARDS` — Creative Commons Attribution 4.0 International (CC BY 4.0) для открытого стартового пакета карточек в `references/`.
+- Упоминания прежней лицензии убраны из `README.md`, `CITATION.cff` и `.zenodo.json`.
+- Добавлен `.agents/skills/zemspravka/SKILL.md`: тот же навык в каталоге `.agents/skills/<имя>/SKILL.md` для GitVerse и GigaAgent. Пути к карточкам из этого файла ведут в корневой каталог `references/` (`../../../references/`).
+- В README добавлена ссылка на публичное зеркало https://gitverse.ru/zemspravka/zemspravka-skill.
+- Содержание карточек и дата последней сверки законодательства не менялись: последняя сверка остаётся 22.12.2026.
+
 ## v1.0.0 (исправления перед публикацией) — 22.12.2026
 
 - Сверка законодательства обновлена на **22.12.2026**.
